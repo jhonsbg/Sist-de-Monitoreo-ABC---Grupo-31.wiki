@@ -1,9 +1,9 @@
-## Procesos de desarrollo ágil 
+## Arquitecturas ágiles de software
 > **Maestría en Ingenieria de Software**
 >
 > **Universidad de los Andes**
 >
-> **Grupo 24**
+> **Grupo 31**
 
 ## Integrantes
 | Nombre | Correo |
